@@ -183,8 +183,9 @@ function closeEdit() { document.getElementById("modalEdit").style.display = "non
     <a href="products.php">Product Management</a>
     <a href="suppliers.php" style="background:#0d6efd;">Supplier Management</a>
     <a href="customers.php">Customer Management</a>
-    <a href="sales.php">Sales</a>
+    <a href="sales.php">Sales Management</a>
     <a href="payments.php">Payments</a>
+    <a href="reports.php">Reports</a>
     <a href="../pages/logout.php" style="background:#dc3545;">Logout</a>
 </div>
 

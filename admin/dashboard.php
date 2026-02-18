@@ -16,14 +16,14 @@
 
         /* SIDEBAR */
         .sidebar {
-            width: 230px;
-            height: 100vh;
-            background: #1e2a38;
-            padding-top: 20px;
-            position: fixed;
-            left: 0;
-            top: 0;
-            color: white;
+        width: 230px;
+        height: 100vh;
+        background: #1e2a38;
+        position: fixed;
+        left: 0;
+        top: 0;
+        color: white;
+        padding-top: 20px;
         }
 
         .sidebar h2 {
@@ -31,13 +31,10 @@
         }
 
         .sidebar a {
-            display: block;
-            padding: 14px 20px;
-            text-decoration: none;
-            color: white;
-            font-size: 15px;
-            margin-bottom: 5px;
-            transition: 0.2s;
+        color: white;
+        padding: 15px 20px;
+        display: block;
+        text-decoration: none;
         }
 
         .sidebar a:hover {
